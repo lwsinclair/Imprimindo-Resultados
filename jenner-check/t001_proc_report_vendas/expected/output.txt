@@ -1,0 +1,31 @@
+                                            SDC - Smart Decision Consulting                                             
+                                Vendas do periodo, com quebras por grupo e departamento.                                
+
+Depto     Grupo     DataVenda  Descricao                                 QtdeVendida  PrecoUnitario  totalvendas  AcumuladoGrupo  AcumuladoDepto
+
+D01       G01       17MAR2021  Produto A                                 10           50             500.00       500.00          500.00        
+D01       G01       17MAR2021  Produto B                                 5            80             400.00       900.00          900.00        
+D01       G02       17MAR2021  Produto C                                 8            30             240.00       240.00          1,140.00      
+D01       G02       17MAR2021  Produto D                                 12           25             300.00       540.00          1,440.00      
+D02       G03       17MAR2021  Produto E                                 20           15             300.00       300.00          300.00        
+D02       G03       17MAR2021  Produto F                                 3            200            600.00       900.00          900.00        
+D02       G04       17MAR2021  Produto G                                 7            45             315.00       315.00          1,215.00      
+D02       G04       17MAR2021  Produto H                                 15           22             330.00       645.00          1,545.00      
+D03       G05       17MAR2021  Produto I                                 6            90             540.00       540.00          540.00        
+D03       G05       17MAR2021  Produto J                                 4            120            480.00       1,020.00        1,020.00
+                                            SDC - Smart Decision Consulting                                             
+                                Vendas do periodo, com quebras por grupo e departamento.                                
+                         Tabela para facilitar visualizacao das quebras de grupo e departamento                         
+
+Depto     Grupo     DataVenda  Descricao                                 QtdeVendida  PrecoUnitario  totalvendas  AcumuladoGrupo  AcumuladoDepto
+
+D01       G01       17MAR2021  Produto A                                 10           50             500          500             500           
+D01       G01       17MAR2021  Produto B                                 5            80             400          900             900           
+D01       G02       17MAR2021  Produto C                                 8            30             240          240             1140          
+D01       G02       17MAR2021  Produto D                                 12           25             300          540             1440          
+D02       G03       17MAR2021  Produto E                                 20           15             300          300             300           
+D02       G03       17MAR2021  Produto F                                 3            200            600          900             900           
+D02       G04       17MAR2021  Produto G                                 7            45             315          315             1215          
+D02       G04       17MAR2021  Produto H                                 15           22             330          645             1545          
+D03       G05       17MAR2021  Produto I                                 6            90             540          540             540           
+D03       G05       17MAR2021  Produto J                                 4            120            480          1020            1020

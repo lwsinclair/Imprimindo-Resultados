@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_proc_report_vendas",
+  "source_file": "ProcReport.sas",
+  "source_blob_sha": "c1757d0f93d6f370ba2caf2e635d3887774139f1",
+  "source_commit": "22aa26974bc4cc5a8a65393f53922290958cdd3b",
+  "tier": "real_data",
+  "notes": "PROC REPORT exercise demonstrating group and department sales breakdowns with accumulated totals (AcumuladoGrupo, AcumuladoDepto). External LIBNAME cgdexcel substituted with inline DATALINES mock data (10 rows). ODS PDF output removed (not needed for listing verification). TITLE justify= option removed as parse-unsupported; core PROC REPORT logic unchanged."
+}
